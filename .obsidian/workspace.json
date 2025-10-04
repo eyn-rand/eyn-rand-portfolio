@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "13e355b100dbce8c",
+    "type": "split",
+    "children": [
+      {
+        "id": "89837573736656ff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2872a6d1d8e56189",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "HTB - MACHINES/GOODGAMES/GoodGames - Write Up.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "GoodGames - Write Up"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "badea601070ec24b",
+    "type": "split",
+    "children": [
+      {
+        "id": "f6d1849eab53f972",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0c07275aa3eaf4fc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b6bfa36a97f2a393",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d036f0050b7a03cb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 204.5
+  },
+  "right": {
+    "id": "6aa874c333de8dbc",
+    "type": "split",
+    "children": [
+      {
+        "id": "74e1dda3e83b0a93",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "966e0038dcef4c4e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "ff4de2d8b0a774f3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "c045b5af46a57f27",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c53d9b00053901d2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "2872a6d1d8e56189",
+  "lastOpenFiles": [
+    "HTB - MACHINES/VALIDATION/Validation - Write Up.md",
+    "INTRODUCCIÓN AL HACKING/ENUMERACIÓN Y GESTORES DE CONTENIDO/CMS (Gestores de CONTENIDO)/DRUPAL/QUÉ ES DRUPAL.md",
+    "INTRODUCCIÓN AL HACKING/EXPLOTACIÓN/OWASP TOP 10/SQLI/SQLi.md",
+    "HTB - MACHINES/GOODGAMES/GoodGames - Write Up.md",
+    "RECURSOS IMGS/Pasted image 20251004135621.png",
+    "RECURSOS IMGS/Pasted image 20251004142339.png",
+    "RECURSOS IMGS/Pasted image 20251004141715.png",
+    "RECURSOS IMGS/Pasted image 20251004141606.png",
+    "RECURSOS IMGS/Pasted image 20251004140037.png",
+    "RECURSOS IMGS/Pasted image 20251004135808.png",
+    "HERRAMIENTAS/ESCANEO/Scanner Puertos.md",
+    "RECURSOS IMGS/Pasted image 20251004114255.png",
+    "HERRAMIENTAS/ESCANEO/Untitled",
+    "HERRAMIENTAS/ESCANEO",
+    "RECURSOS IMGS/Pasted image 20251004125346.png",
+    "RECURSOS IMGS/Pasted image 20251004123118.png",
+    "RECURSOS IMGS/Pasted image 20251004122706.png",
+    "INTRODUCCIÓN AL HACKING/EXPLOTACIÓN/OWASP TOP 10/SSTI/SSTI.md",
+    "SOFTWARE BÁSICO/MICROFRAMEWORK/Flask.md",
+    "SOFTWARE BÁSICO/MICROFRAMEWORK",
+    "HERRAMIENTAS/HASH CRACKING/John the ripper.md",
+    "HERRAMIENTAS/SQLi/Scripts/Scripts SQLi.md",
+    "HERRAMIENTAS/SQLi/Scripts",
+    "HERRAMIENTAS/SQLi",
+    "HERRAMIENTAS/HASH CRACKING/hash-identifier.md",
+    "HERRAMIENTAS/HASH CRACKING",
+    "HERRAMIENTAS",
+    "BASH BASICOS/BASH SCRIPTING/BUSCADOR HTB - HTB EXPLORER.md",
+    "INTRODUCCIÓN AL HACKING/EXPLOTACIÓN/OWASP TOP 10/SQLI/Blind SQLi.md",
+    "INTRODUCCIÓN AL HACKING/EXPLOTACIÓN/OWASP TOP 10/SSTI",
+    "INTRODUCCIÓN AL HACKING/DOCKER/Docker.md",
+    "HTB - MACHINES/GOODGAMES",
+    "HTB - MACHINES/VALIDATION",
+    "INTRODUCCIÓN AL HACKING/RECONOCIMIENTO/NMAP.md",
+    "SOFTWARE BÁSICO/BASES DE DATOS/Base de datos.md",
+    "SOFTWARE BÁSICO/BASES DE DATOS/MariaDB.md",
+    "SOFTWARE BÁSICO/SERVIDORES WEB/Apache2.md",
+    "INTRODUCCIÓN AL HACKING/ENUMERACIÓN Y GESTORES DE CONTENIDO/HTTP Y HTTPS/Método GET.md",
+    "INTRODUCCIÓN AL HACKING/ENUMERACIÓN Y GESTORES DE CONTENIDO/HTTP Y HTTPS/QUÉ ES HTTP Y HTTPS?.md",
+    "INTRODUCCIÓN AL HACKING/INTRODUCCIÓN/CONCEPTOS BÁSICOS/Servidor.md",
+    "INTRODUCCIÓN AL HACKING/INTRODUCCIÓN/CONCEPTOS BÁSICOS/CONCEPTOS BÁSICOS.md",
+    "INTRODUCCIÓN AL HACKING/INTRODUCCIÓN/PROTOCOLOS RED.md",
+    "INTRODUCCIÓN AL HACKING/INTRODUCCIÓN/MODELO OSI.md",
+    "INTRODUCCIÓN AL HACKING/INTRODUCCIÓN/DIRECCIONES MAC (OUI Y NIC).md",
+    "INTRODUCCIÓN AL HACKING/EXPLOTACIÓN/BURPSUITE/Repeater.md",
+    "INTRODUCCIÓN AL HACKING/EXPLOTACIÓN/BURPSUITE/Proxy.md"
+  ]
+}
